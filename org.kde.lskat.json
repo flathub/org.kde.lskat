@@ -24,8 +24,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -41,8 +41,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/lskat-26.08.3.tar.xz",
-                    "sha256": "c559acab7e1898a98954d8b28ce690547051557828c972afad0d490e713f3134",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/lskat-26.12.0.tar.xz",
+                    "sha256": "0d85b7851b5726c9d0dba94d64e515496aa4fa64d7ddea5c53bc4a5be1097686",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
